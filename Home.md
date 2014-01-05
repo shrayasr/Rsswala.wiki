@@ -1,1 +1,3 @@
-Welcome to the rsswala wiki!
+Links:
+
+* [API Endpoints](https://github.com/shrayas/rsswala/wiki/API-Endpoints)
