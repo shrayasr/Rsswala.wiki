@@ -115,3 +115,14 @@ Mark an item as read
 ####Outputs
 NA
 
+---
+
+###/import
+####Method
+POST
+####Description
+Import an OPML file
+####Inputs
+`opml_file`: The file to be imported. Uploaded as `enctype="multipart/form-data"` from a HTML form
+####Outputs
+NA
