@@ -1,59 +1,59 @@
-###/
-####Method
+### /
+#### Method
 GET
-####Description
+#### Description
 Prints a Hello message
-####Inputs
+#### Inputs
 NA
-####Outputs
+#### Outputs
 A Hello message
 
 ---
 
-###/login
-####Method
+### /login
+#### Method
 POST
-####Description
+#### Description
 Logs you into the system
-####Inputs
+#### Inputs
 `email` : A valid email ID that is registered with the system
-####Outputs
+#### Outputs
 Login success/failure message
 
 ---
 
-###/whoami
-####Method
+### /whoami
+#### Method
 GET
-####Description
+#### Description
 Tells you who you are, if you are logged in
-####Inputs
+#### Inputs
 NA
-####Outputs
+#### Outputs
 Who you are / Message
 
 ---
 
-###/logout
-####Method
+### /logout
+#### Method
 POST
-####Description
+#### Description
 Logs you out of the system, if you're logged in
-####Inputs
+#### Inputs
 NA
-####Outputs
+#### Outputs
 Message
 
 ---
 
-###/feeds
-####Method
+### /feeds
+#### Method
 GET
-####Description
+#### Description
 Get the list of feeds associated with the user
-####Inputs
+#### Inputs
 NA
-####Outputs
+#### Outputs
 Array of feeds. The fields are: 
 * feed_id
 * link
@@ -63,25 +63,25 @@ Array of feeds. The fields are:
 
 -
 
-####Method
+#### Method
 POST
-####Description
+#### Description
 Create / Subscribe to a new feed
-####Inputs
+#### Inputs
 `feed_url` : URL of the feed you're trying to subscribe to
-####Outputs
+#### Outputs
 New feed ID
 
 ---
 
-###/feeds/items
-####Method
+### /feeds/items
+#### Method
 GET
-####Description
+#### Description
 Get all the items for all the feeds that one is subscribed to
-####Inputs
+#### Inputs
 NA
-####Outputs
+#### Outputs
 Array of Items. The fields are:
 * published date
 * title
@@ -93,36 +93,36 @@ Array of Items. The fields are:
 
 ---
 
-###/feeds/\<FEED_ID\>/items
-####Method
+### /feeds/\<FEED_ID\>/items
+#### Method
 GET
-####Description
+#### Description
 Get the items for **that** particular feed (specified by FEED_ID)
-####Inputs
+#### Inputs
 `FEED_ID` : The feed_id to get the items for
-####Outputs
+#### Outputs
 Same as `/feeds/items` call
 
 ---
 
-###/feeds/items/\<ITEM_ID\>
-####Method
+### /feeds/items/\<ITEM_ID\>
+#### Method
 POST
-####Description
+#### Description
 Mark an item as read
-####Inputs
+#### Inputs
 `ITEM_ID` : The item_id of the item to be marked as read
-####Outputs
+#### Outputs
 NA
 
 ---
 
-###/import
-####Method
+### /import
+#### Method
 POST
-####Description
+#### Description
 Import an OPML file
-####Inputs
+#### Inputs
 `opml_file`: The file to be imported. Uploaded as `enctype="multipart/form-data"` from a HTML form
-####Outputs
+#### Outputs
 NA
